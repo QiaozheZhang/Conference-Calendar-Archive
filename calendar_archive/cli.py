@@ -17,7 +17,7 @@ def build_parser() -> argparse.ArgumentParser:
     sync = subparsers.add_parser("sync", help="fetch, merge, and publish feeds")
     sync.add_argument("--config", type=Path, default=Path("sources.json"))
     sync.add_argument("--state", type=Path, default=Path("data/archive.json"))
-    sync.add_argument("--output", type=Path, default=Path("public/calendar.ics"))
+    sync.add_argument("--output", type=Path, default=Path("public/conference-dates.ics"))
     sync.add_argument("--timeout", type=int, default=30)
     return parser
 
