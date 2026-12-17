@@ -1,0 +1,17 @@
+{
+  "calendar_name": "Conference Calendar Archive",
+  "sources": [
+    {
+      "id": "iclr",
+      "name": "ICLR"
+    },
+    {
+      "id": "icml",
+      "name": "ICML"
+    },
+    {
+      "id": "neurips",
+      "name": "NeurIPS"
+    }
+  ]
+}
