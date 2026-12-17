@@ -2,7 +2,7 @@
 
 将多个官方 iCalendar（`.ics`）订阅源聚合成一个永久订阅源，并保留所有曾经出现过的日历组件。
 
-项目默认准备了 ICLR、ICML 和 NeurIPS 三个源槽位。通过 GitHub Actions 每四小时同步一次，再由 GitHub Pages 提供一个固定的 `calendar.ics` 地址。以后增加会议时只需要修改 `sources.json`，不需要修改聚合代码。
+项目默认准备了 ICLR、ICML 和 NeurIPS 三个源槽位。通过 GitHub Actions 每四小时同步一次，再由 GitHub Pages 提供一个固定的 `conference-dates.ics` 地址。以后增加会议时只需要修改 `sources.json`，不需要修改聚合代码。
 
 ## 保留规则
 
@@ -19,7 +19,7 @@
 ```text
 calendar_archive/            聚合、解析和归档代码
 data/archive.json            永久状态及事件版本历史
-public/calendar.ics          提供给日历客户端的最终订阅文件
+public/conference-dates.ics  提供给日历客户端的最终订阅文件
 sources.json                 订阅源配置
 tests/                       行为测试
 .github/workflows/           定时同步与 GitHub Pages 发布
@@ -59,14 +59,15 @@ JSON 的键必须与 `sources.json` 中的 `id` 完全一致。
 
 1. 运行测试；
 2. 获取所有启用的官方订阅源；
-3. 合并并提交 `data/archive.json` 和 `public/calendar.ics`；
+3. 合并并提交 `data/archive.json` 和 `public/conference-dates.ics`；
 4. 发布 GitHub Pages。
 
 发布后的订阅地址通常是：
 
 ```text
-https://你的用户名.github.io/仓库名/calendar.ics
+https://你的用户名.github.io/仓库名/conference-dates.ics
 ```
+(此地址订阅通常失败，可采用raw文件进行订阅或者自定义域名即可)
 
 在 Mac 日历中选择 **文件 → 新建日历订阅**，粘贴该地址，并将自动刷新设置为每小时。
 
@@ -102,7 +103,7 @@ https://你的用户名.github.io/仓库名/calendar.ics
 {
   "id": "public-conference",
   "name": "Public Conference",
-  "url": "https://example.org/calendar.ics"
+  "url": "https://example.org/conference-dates.ics"
 }
 ```
 
@@ -159,4 +160,4 @@ python -m calendar_archive.cli sync
 
 ## 隐私说明
 
-最终 `calendar.ics` 是公开文件，里面会包含官方源提供的事件内容，但不会包含订阅源 URL。请不要把私人安排混入这些源，也不要把带令牌的源地址直接写进公开配置。
+最终 `conference-dates.ics` 是公开文件，里面会包含官方源提供的事件内容，但不会包含订阅源 URL。请不要把私人安排混入这些源，也不要把带令牌的源地址直接写进公开配置。
