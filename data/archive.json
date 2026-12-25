@@ -2,7 +2,7 @@
   "calendar_name": "Conference Dates",
   "components": {
     "iclr|VEVENT|UID:Abstract Deadline--iclr-2027--340": {
-      "current_sha256": "47dc8f1a498285896a2a32f66d9ea8fd8294a36a4bbabef7b583f457474dff21",
+      "current_sha256": "8f95b51bc05dc7caa9697f55e83bfe5cd8b07edafb3a40c42dd5bcdf5be7c9b6",
       "first_seen_at": "2026-12-17T08:39:00+00:00",
       "kind": "VEVENT",
       "original_uid": "Abstract Deadline--iclr-2027--340",
@@ -10,7 +10,7 @@
       "source_id": "iclr",
       "source_name": "ICLR",
       "tzid": null,
-      "updated_at": "2026-12-24T18:45:40+00:00",
+      "updated_at": "2026-12-25T00:16:52+00:00",
       "versions": [
         {
           "observed_at": "2026-12-17T08:39:00+00:00",
@@ -146,11 +146,16 @@
           "observed_at": "2026-12-24T18:45:40+00:00",
           "raw": "BEGIN:VEVENT\nSUMMARY:ICLR Abstract Deadline\nDTSTART:20260919T115959Z\nDTEND:20260919T122959Z\nDTSTAMP:20261224T104541Z\nUID:Abstract Deadline--iclr-2027--340\nCATEGORIES:\nDESCRIPTION:\nURL:https://iclr.cc\nEND:VEVENT",
           "sha256": "47dc8f1a498285896a2a32f66d9ea8fd8294a36a4bbabef7b583f457474dff21"
+        },
+        {
+          "observed_at": "2026-12-25T00:16:52+00:00",
+          "raw": "BEGIN:VEVENT\nSUMMARY:ICLR Abstract Deadline\nDTSTART:20260919T115959Z\nDTEND:20260919T122959Z\nDTSTAMP:20261224T161652Z\nUID:Abstract Deadline--iclr-2027--340\nCATEGORIES:\nDESCRIPTION:\nURL:https://iclr.cc\nEND:VEVENT",
+          "sha256": "8f95b51bc05dc7caa9697f55e83bfe5cd8b07edafb3a40c42dd5bcdf5be7c9b6"
         }
       ]
     },
     "iclr|VEVENT|UID:Final Decisions--iclr-2027--347": {
-      "current_sha256": "d58f254eb22e6ce23b90fd143c760c27faf86969b409c4500a5325242747618e",
+      "current_sha256": "5a0517b806933cacd91ea0b7fe4e76b402ca9a627086c09e0637c39d86266307",
       "first_seen_at": "2026-12-17T08:39:00+00:00",
       "kind": "VEVENT",
       "original_uid": "Final Decisions--iclr-2027--347",
@@ -158,7 +163,7 @@
       "source_id": "iclr",
       "source_name": "ICLR",
       "tzid": null,
-      "updated_at": "2026-12-24T18:45:40+00:00",
+      "updated_at": "2026-12-25T00:16:52+00:00",
       "versions": [
         {
           "observed_at": "2026-12-17T08:39:00+00:00",
@@ -294,11 +299,16 @@
           "observed_at": "2026-12-24T18:45:40+00:00",
           "raw": "BEGIN:VEVENT\nSUMMARY:ICLR Final Decisions\nDTSTART:20261216T180000Z\nDTEND:20261216T183000Z\nDTSTAMP:20261224T104541Z\nUID:Final Decisions--iclr-2027--347\nCATEGORIES:\nDESCRIPTION:\nURL:https://iclr.cc\nEND:VEVENT",
           "sha256": "d58f254eb22e6ce23b90fd143c760c27faf86969b409c4500a5325242747618e"
+        },
+        {
+          "observed_at": "2026-12-25T00:16:52+00:00",
+          "raw": "BEGIN:VEVENT\nSUMMARY:ICLR Final Decisions\nDTSTART:20261216T180000Z\nDTEND:20261216T183000Z\nDTSTAMP:20261224T161652Z\nUID:Final Decisions--iclr-2027--347\nCATEGORIES:\nDESCRIPTION:\nURL:https://iclr.cc\nEND:VEVENT",
+          "sha256": "5a0517b806933cacd91ea0b7fe4e76b402ca9a627086c09e0637c39d86266307"
         }
       ]
     },
     "iclr|VEVENT|UID:Paper Deadline--iclr-2027--341": {
-      "current_sha256": "6568ad9fe286fddba31e62277fa33d1460b957ee884bf8b787282ac82b1f67d6",
+      "current_sha256": "ae26feba3e48efa5e06a0637c9b095e91b3524b5f313c3b519f2651e29d02067",
       "first_seen_at": "2026-12-17T08:39:00+00:00",
       "kind": "VEVENT",
       "original_uid": "Paper Deadline--iclr-2027--341",
@@ -306,7 +316,7 @@
       "source_id": "iclr",
       "source_name": "ICLR",
       "tzid": null,
-      "updated_at": "2026-12-24T18:45:40+00:00",
+      "updated_at": "2026-12-25T00:16:52+00:00",
       "versions": [
         {
           "observed_at": "2026-12-17T08:39:00+00:00",
@@ -442,11 +452,16 @@
           "observed_at": "2026-12-24T18:45:40+00:00",
           "raw": "BEGIN:VEVENT\nSUMMARY:ICLR Paper Deadline\nDTSTART:20260926T115959Z\nDTEND:20260926T122959Z\nDTSTAMP:20261224T104541Z\nUID:Paper Deadline--iclr-2027--341\nCATEGORIES:\nDESCRIPTION:\nURL:https://iclr.cc\nEND:VEVENT",
           "sha256": "6568ad9fe286fddba31e62277fa33d1460b957ee884bf8b787282ac82b1f67d6"
+        },
+        {
+          "observed_at": "2026-12-25T00:16:52+00:00",
+          "raw": "BEGIN:VEVENT\nSUMMARY:ICLR Paper Deadline\nDTSTART:20260926T115959Z\nDTEND:20260926T122959Z\nDTSTAMP:20261224T161652Z\nUID:Paper Deadline--iclr-2027--341\nCATEGORIES:\nDESCRIPTION:\nURL:https://iclr.cc\nEND:VEVENT",
+          "sha256": "ae26feba3e48efa5e06a0637c9b095e91b3524b5f313c3b519f2651e29d02067"
         }
       ]
     },
     "iclr|VEVENT|UID:Reviews Released--iclr-2027--342": {
-      "current_sha256": "136b393cd881c23a39f7e075648e8b83bb33b0099506984bc4109dbee33a86c4",
+      "current_sha256": "986590b331c65a35b4f37f30a269d688415d25325cd9b616909dd6a7c297934d",
       "first_seen_at": "2026-12-17T08:39:00+00:00",
       "kind": "VEVENT",
       "original_uid": "Reviews Released--iclr-2027--342",
@@ -454,7 +469,7 @@
       "source_id": "iclr",
       "source_name": "ICLR",
       "tzid": null,
-      "updated_at": "2026-12-24T18:45:40+00:00",
+      "updated_at": "2026-12-25T00:16:52+00:00",
       "versions": [
         {
           "observed_at": "2026-12-17T08:39:00+00:00",
@@ -590,11 +605,16 @@
           "observed_at": "2026-12-24T18:45:40+00:00",
           "raw": "BEGIN:VEVENT\nSUMMARY:ICLR Reviews Released\nDTSTART:20261105T170000Z\nDTEND:20261105T173000Z\nDTSTAMP:20261224T104541Z\nUID:Reviews Released--iclr-2027--342\nCATEGORIES:\nDESCRIPTION:\nURL:https://iclr.cc\nEND:VEVENT",
           "sha256": "136b393cd881c23a39f7e075648e8b83bb33b0099506984bc4109dbee33a86c4"
+        },
+        {
+          "observed_at": "2026-12-25T00:16:52+00:00",
+          "raw": "BEGIN:VEVENT\nSUMMARY:ICLR Reviews Released\nDTSTART:20261105T170000Z\nDTEND:20261105T173000Z\nDTSTAMP:20261224T161652Z\nUID:Reviews Released--iclr-2027--342\nCATEGORIES:\nDESCRIPTION:\nURL:https://iclr.cc\nEND:VEVENT",
+          "sha256": "986590b331c65a35b4f37f30a269d688415d25325cd9b616909dd6a7c297934d"
         }
       ]
     },
     "icml|VEVENT|UID:AbstractDeadline--icml-2027--443": {
-      "current_sha256": "a1e03e3975c793263dcc58a915bfc1cd43444de423d13997dcfaa3d14d4ddad7",
+      "current_sha256": "e31935552fea6cc7821bf289bae0d49e4ba7fed6f6a9cc1d8016aeb965c1e7d1",
       "first_seen_at": "2026-12-17T08:39:00+00:00",
       "kind": "VEVENT",
       "original_uid": "AbstractDeadline--icml-2027--443",
@@ -602,7 +622,7 @@
       "source_id": "icml",
       "source_name": "ICML",
       "tzid": null,
-      "updated_at": "2026-12-24T18:45:40+00:00",
+      "updated_at": "2026-12-25T00:16:52+00:00",
       "versions": [
         {
           "observed_at": "2026-12-17T08:39:00+00:00",
@@ -738,11 +758,16 @@
           "observed_at": "2026-12-24T18:45:40+00:00",
           "raw": "BEGIN:VEVENT\nSUMMARY:ICML Abstract Submission Deadline\nDTSTART:20270115T115959Z\nDTEND:20270115T122959Z\nDTSTAMP:20261224T104541Z\nUID:AbstractDeadline--icml-2027--443\nCATEGORIES:\nDESCRIPTION:Abstract Submission Deadline\nURL:https://icml.cc\nEND:VEVENT",
           "sha256": "a1e03e3975c793263dcc58a915bfc1cd43444de423d13997dcfaa3d14d4ddad7"
+        },
+        {
+          "observed_at": "2026-12-25T00:16:52+00:00",
+          "raw": "BEGIN:VEVENT\nSUMMARY:ICML Abstract Submission Deadline\nDTSTART:20270115T115959Z\nDTEND:20270115T122959Z\nDTSTAMP:20261224T161652Z\nUID:AbstractDeadline--icml-2027--443\nCATEGORIES:\nDESCRIPTION:Abstract Submission Deadline\nURL:https://icml.cc\nEND:VEVENT",
+          "sha256": "e31935552fea6cc7821bf289bae0d49e4ba7fed6f6a9cc1d8016aeb965c1e7d1"
         }
       ]
     },
     "icml|VEVENT|UID:AuthorNotification--icml-2027--450": {
-      "current_sha256": "6672bb13388b2749fd82f7554351702e6158b0cf402107db3ee248cd88addbc0",
+      "current_sha256": "7d790bea3ed4da64145babf942872b7a2d148e96b72670d002ad37b7483f3765",
       "first_seen_at": "2026-12-17T08:39:00+00:00",
       "kind": "VEVENT",
       "original_uid": "AuthorNotification--icml-2027--450",
@@ -750,7 +775,7 @@
       "source_id": "icml",
       "source_name": "ICML",
       "tzid": null,
-      "updated_at": "2026-12-24T18:45:40+00:00",
+      "updated_at": "2026-12-25T00:16:52+00:00",
       "versions": [
         {
           "observed_at": "2026-12-17T08:39:00+00:00",
@@ -886,11 +911,16 @@
           "observed_at": "2026-12-24T18:45:40+00:00",
           "raw": "BEGIN:VEVENT\nSUMMARY:ICML Author Notification (Final Decisions)\nDTSTART:20270503T150000Z\nDTEND:20270503T153000Z\nDTSTAMP:20261224T104541Z\nUID:AuthorNotification--icml-2027--450\nCATEGORIES:\nDESCRIPTION:Author Notification (Final Decisions)\nURL:https://icml.cc\nEND:VEVENT",
           "sha256": "6672bb13388b2749fd82f7554351702e6158b0cf402107db3ee248cd88addbc0"
+        },
+        {
+          "observed_at": "2026-12-25T00:16:52+00:00",
+          "raw": "BEGIN:VEVENT\nSUMMARY:ICML Author Notification (Final Decisions)\nDTSTART:20270503T150000Z\nDTEND:20270503T153000Z\nDTSTAMP:20261224T161652Z\nUID:AuthorNotification--icml-2027--450\nCATEGORIES:\nDESCRIPTION:Author Notification (Final Decisions)\nURL:https://icml.cc\nEND:VEVENT",
+          "sha256": "7d790bea3ed4da64145babf942872b7a2d148e96b72670d002ad37b7483f3765"
         }
       ]
     },
     "icml|VEVENT|UID:PaperSubmissionDeadline--icml-2027--442": {
-      "current_sha256": "20bff8cfcf737dd9735afe2f3d4b102779e9dae4d3cfce36b311a427645e6eb8",
+      "current_sha256": "4278146e81b8d30c585c96796bc97981a77c50bc7a96774a78d742432399a24c",
       "first_seen_at": "2026-12-17T08:39:00+00:00",
       "kind": "VEVENT",
       "original_uid": "PaperSubmissionDeadline--icml-2027--442",
@@ -898,7 +928,7 @@
       "source_id": "icml",
       "source_name": "ICML",
       "tzid": null,
-      "updated_at": "2026-12-24T18:45:40+00:00",
+      "updated_at": "2026-12-25T00:16:52+00:00",
       "versions": [
         {
           "observed_at": "2026-12-17T08:39:00+00:00",
@@ -1034,11 +1064,16 @@
           "observed_at": "2026-12-24T18:45:40+00:00",
           "raw": "BEGIN:VEVENT\nSUMMARY:ICML Full Paper Submission Deadline\nDTSTART:20270123T115959Z\nDTEND:20270123T122959Z\nDTSTAMP:20261224T104541Z\nUID:PaperSubmissionDeadline--icml-2027--442\nCATEGORIES:\nDESCRIPTION:Full Paper Submission Deadline\nURL:https://icml.cc\nEND:VEVENT",
           "sha256": "20bff8cfcf737dd9735afe2f3d4b102779e9dae4d3cfce36b311a427645e6eb8"
+        },
+        {
+          "observed_at": "2026-12-25T00:16:52+00:00",
+          "raw": "BEGIN:VEVENT\nSUMMARY:ICML Full Paper Submission Deadline\nDTSTART:20270123T115959Z\nDTEND:20270123T122959Z\nDTSTAMP:20261224T161652Z\nUID:PaperSubmissionDeadline--icml-2027--442\nCATEGORIES:\nDESCRIPTION:Full Paper Submission Deadline\nURL:https://icml.cc\nEND:VEVENT",
+          "sha256": "4278146e81b8d30c585c96796bc97981a77c50bc7a96774a78d742432399a24c"
         }
       ]
     },
     "icml|VEVENT|UID:PaperSubmissionStart--icml-2027--454": {
-      "current_sha256": "19af28f172a2b57b6a5d9dd8b96fe4316f887e349733fe388b9cf2f795f39bb6",
+      "current_sha256": "de358c6abc632543a4ccb7a09c2158f8e1cda341d43fcb36bf6e0b4f1b3670bf",
       "first_seen_at": "2026-12-17T08:39:00+00:00",
       "kind": "VEVENT",
       "original_uid": "PaperSubmissionStart--icml-2027--454",
@@ -1046,7 +1081,7 @@
       "source_id": "icml",
       "source_name": "ICML",
       "tzid": null,
-      "updated_at": "2026-12-24T18:45:40+00:00",
+      "updated_at": "2026-12-25T00:16:52+00:00",
       "versions": [
         {
           "observed_at": "2026-12-17T08:39:00+00:00",
@@ -1182,11 +1217,16 @@
           "observed_at": "2026-12-24T18:45:40+00:00",
           "raw": "BEGIN:VEVENT\nSUMMARY:ICML Paper Submission Opens for Main Conference\nDTSTART:20270108T030000Z\nDTEND:20270108T033000Z\nDTSTAMP:20261224T104541Z\nUID:PaperSubmissionStart--icml-2027--454\nCATEGORIES:\nDESCRIPTION:Paper Submission Opens for Main Conference\nURL:https://icml.cc\nEND:VEVENT",
           "sha256": "19af28f172a2b57b6a5d9dd8b96fe4316f887e349733fe388b9cf2f795f39bb6"
+        },
+        {
+          "observed_at": "2026-12-25T00:16:52+00:00",
+          "raw": "BEGIN:VEVENT\nSUMMARY:ICML Paper Submission Opens for Main Conference\nDTSTART:20270108T030000Z\nDTEND:20270108T033000Z\nDTSTAMP:20261224T161652Z\nUID:PaperSubmissionStart--icml-2027--454\nCATEGORIES:\nDESCRIPTION:Paper Submission Opens for Main Conference\nURL:https://icml.cc\nEND:VEVENT",
+          "sha256": "de358c6abc632543a4ccb7a09c2158f8e1cda341d43fcb36bf6e0b4f1b3670bf"
         }
       ]
     },
     "neurips|VEVENT|UID:FullPaperSubmissionDeadline--neurips-2026--741": {
-      "current_sha256": "0d218db84f8ad00ffdda617af613a8f9e90dc8ec5d6a224413976ac51197ea84",
+      "current_sha256": "afad41dbdd8e015894256342cb3a69c1bdec0f556bc6ea45f05d3029df6c839b",
       "first_seen_at": "2026-12-17T08:39:00+00:00",
       "kind": "VEVENT",
       "original_uid": "FullPaperSubmissionDeadline--neurips-2026--741",
@@ -1194,7 +1234,7 @@
       "source_id": "neurips",
       "source_name": "NeurIPS",
       "tzid": null,
-      "updated_at": "2026-12-24T18:45:40+00:00",
+      "updated_at": "2026-12-25T00:16:52+00:00",
       "versions": [
         {
           "observed_at": "2026-12-17T08:39:00+00:00",
@@ -1330,11 +1370,16 @@
           "observed_at": "2026-12-24T18:45:40+00:00",
           "raw": "BEGIN:VEVENT\nSUMMARY:NeurIPS Full Paper Submission Deadline\nDTSTART:20260507T115959Z\nDTEND:20260507T122959Z\nDTSTAMP:20261224T104541Z\nUID:FullPaperSubmissionDeadline--neurips-2026--741\nCATEGORIES:\nDESCRIPTION:Full Paper Submission Deadline\nURL:https://neurips.cc\nEND:VEVENT",
           "sha256": "0d218db84f8ad00ffdda617af613a8f9e90dc8ec5d6a224413976ac51197ea84"
+        },
+        {
+          "observed_at": "2026-12-25T00:16:52+00:00",
+          "raw": "BEGIN:VEVENT\nSUMMARY:NeurIPS Full Paper Submission Deadline\nDTSTART:20260507T115959Z\nDTEND:20260507T122959Z\nDTSTAMP:20261224T161653Z\nUID:FullPaperSubmissionDeadline--neurips-2026--741\nCATEGORIES:\nDESCRIPTION:Full Paper Submission Deadline\nURL:https://neurips.cc\nEND:VEVENT",
+          "sha256": "afad41dbdd8e015894256342cb3a69c1bdec0f556bc6ea45f05d3029df6c839b"
         }
       ]
     },
     "neurips|VEVENT|UID:PaperAbstractSubmissionDeadline--neurips-2026--739": {
-      "current_sha256": "707bfcf3e2ed4f58651236e776fc816bf3a8262ff91d8db87e405b4b1cbb88bc",
+      "current_sha256": "abbae0eae1aaededa96d5ca85d35e59ef4fcdf0f8c3bfda8faee56083a391a4d",
       "first_seen_at": "2026-12-17T08:39:00+00:00",
       "kind": "VEVENT",
       "original_uid": "PaperAbstractSubmissionDeadline--neurips-2026--739",
@@ -1342,7 +1387,7 @@
       "source_id": "neurips",
       "source_name": "NeurIPS",
       "tzid": null,
-      "updated_at": "2026-12-24T18:45:40+00:00",
+      "updated_at": "2026-12-25T00:16:52+00:00",
       "versions": [
         {
           "observed_at": "2026-12-17T08:39:00+00:00",
@@ -1478,11 +1523,16 @@
           "observed_at": "2026-12-24T18:45:40+00:00",
           "raw": "BEGIN:VEVENT\nSUMMARY:NeurIPS Paper Abstract Submission Deadline\nDTSTART:20260505T115959Z\nDTEND:20260505T122959Z\nDTSTAMP:20261224T104541Z\nUID:PaperAbstractSubmissionDeadline--neurips-2026--739\nCATEGORIES:\nDESCRIPTION:Paper Abstract Submission Deadline\nURL:https://neurips.cc\nEND:VEVENT",
           "sha256": "707bfcf3e2ed4f58651236e776fc816bf3a8262ff91d8db87e405b4b1cbb88bc"
+        },
+        {
+          "observed_at": "2026-12-25T00:16:52+00:00",
+          "raw": "BEGIN:VEVENT\nSUMMARY:NeurIPS Paper Abstract Submission Deadline\nDTSTART:20260505T115959Z\nDTEND:20260505T122959Z\nDTSTAMP:20261224T161653Z\nUID:PaperAbstractSubmissionDeadline--neurips-2026--739\nCATEGORIES:\nDESCRIPTION:Paper Abstract Submission Deadline\nURL:https://neurips.cc\nEND:VEVENT",
+          "sha256": "abbae0eae1aaededa96d5ca85d35e59ef4fcdf0f8c3bfda8faee56083a391a4d"
         }
       ]
     },
     "neurips|VEVENT|UID:PaperAuthorNotifications--neurips-2026--742": {
-      "current_sha256": "9a186ce926b0f769c5671e20b24522b173b67ecd30e86bf567983ac8f35769d8",
+      "current_sha256": "e9f26aef2bc7845601e6cd6874e4ce032a2c45ac401855c9dbbbc8f24b536c67",
       "first_seen_at": "2026-12-17T08:39:00+00:00",
       "kind": "VEVENT",
       "original_uid": "PaperAuthorNotifications--neurips-2026--742",
@@ -1490,7 +1540,7 @@
       "source_id": "neurips",
       "source_name": "NeurIPS",
       "tzid": null,
-      "updated_at": "2026-12-24T18:45:40+00:00",
+      "updated_at": "2026-12-25T00:16:52+00:00",
       "versions": [
         {
           "observed_at": "2026-12-17T08:39:00+00:00",
@@ -1626,11 +1676,16 @@
           "observed_at": "2026-12-24T18:45:40+00:00",
           "raw": "BEGIN:VEVENT\nSUMMARY:NeurIPS Paper Author Notifications\nDTSTART:20260925T115959Z\nDTEND:20260925T122959Z\nDTSTAMP:20261224T104541Z\nUID:PaperAuthorNotifications--neurips-2026--742\nCATEGORIES:\nDESCRIPTION:Paper Author Notifications\nURL:https://neurips.cc\nEND:VEVENT",
           "sha256": "9a186ce926b0f769c5671e20b24522b173b67ecd30e86bf567983ac8f35769d8"
+        },
+        {
+          "observed_at": "2026-12-25T00:16:52+00:00",
+          "raw": "BEGIN:VEVENT\nSUMMARY:NeurIPS Paper Author Notifications\nDTSTART:20260925T115959Z\nDTEND:20260925T122959Z\nDTSTAMP:20261224T161653Z\nUID:PaperAuthorNotifications--neurips-2026--742\nCATEGORIES:\nDESCRIPTION:Paper Author Notifications\nURL:https://neurips.cc\nEND:VEVENT",
+          "sha256": "e9f26aef2bc7845601e6cd6874e4ce032a2c45ac401855c9dbbbc8f24b536c67"
         }
       ]
     },
     "neurips|VEVENT|UID:PaperCameraReadyDeadline--neurips-2026--786": {
-      "current_sha256": "c98a58a2a2fb773bab8b1cc192700cd77447b0ea996b59b0a3d965f78de6af0d",
+      "current_sha256": "eb2bd769ea9b43e446a3c0c5acd85f180ed7416df796b0b7d3408a94821b43c6",
       "first_seen_at": "2026-12-17T08:39:00+00:00",
       "kind": "VEVENT",
       "original_uid": "PaperCameraReadyDeadline--neurips-2026--786",
@@ -1638,7 +1693,7 @@
       "source_id": "neurips",
       "source_name": "NeurIPS",
       "tzid": null,
-      "updated_at": "2026-12-24T18:45:40+00:00",
+      "updated_at": "2026-12-25T00:16:52+00:00",
       "versions": [
         {
           "observed_at": "2026-12-17T08:39:00+00:00",
@@ -1774,11 +1829,16 @@
           "observed_at": "2026-12-24T18:45:40+00:00",
           "raw": "BEGIN:VEVENT\nSUMMARY:NeurIPS Paper Camera Ready Deadline\nDTSTART:20261107T115959Z\nDTEND:20261107T122959Z\nDTSTAMP:20261224T104542Z\nUID:PaperCameraReadyDeadline--neurips-2026--786\nCATEGORIES:\nDESCRIPTION:Paper Camera Ready Deadline\nURL:https://neurips.cc\nEND:VEVENT",
           "sha256": "c98a58a2a2fb773bab8b1cc192700cd77447b0ea996b59b0a3d965f78de6af0d"
+        },
+        {
+          "observed_at": "2026-12-25T00:16:52+00:00",
+          "raw": "BEGIN:VEVENT\nSUMMARY:NeurIPS Paper Camera Ready Deadline\nDTSTART:20261107T115959Z\nDTEND:20261107T122959Z\nDTSTAMP:20261224T161653Z\nUID:PaperCameraReadyDeadline--neurips-2026--786\nCATEGORIES:\nDESCRIPTION:Paper Camera Ready Deadline\nURL:https://neurips.cc\nEND:VEVENT",
+          "sha256": "eb2bd769ea9b43e446a3c0c5acd85f180ed7416df796b0b7d3408a94821b43c6"
         }
       ]
     },
     "neurips|VEVENT|UID:PaperLocationAssignmentNotifications--neurips-2026--781": {
-      "current_sha256": "962ac1ceafc38a739b5f06fb026b9b76ae0ae057298d5af5d8c8c8981879efcc",
+      "current_sha256": "4f47d5e0ee35359fb368dc3b4743c6aefe7f186a324ef534e717d15edbbd6794",
       "first_seen_at": "2026-12-17T08:39:00+00:00",
       "kind": "VEVENT",
       "original_uid": "PaperLocationAssignmentNotifications--neurips-2026--781",
@@ -1786,7 +1846,7 @@
       "source_id": "neurips",
       "source_name": "NeurIPS",
       "tzid": null,
-      "updated_at": "2026-12-24T18:45:40+00:00",
+      "updated_at": "2026-12-25T00:16:52+00:00",
       "versions": [
         {
           "observed_at": "2026-12-17T08:39:00+00:00",
@@ -1922,11 +1982,16 @@
           "observed_at": "2026-12-24T18:45:40+00:00",
           "raw": "BEGIN:VEVENT\nSUMMARY:NeurIPS Paper Location Assignment Notifications\nDTSTART:20261006T170000Z\nDTEND:20261006T173000Z\nDTSTAMP:20261224T104542Z\nUID:PaperLocationAssignmentNotifications--neurips-2026--781\nCATEGORIES:\nDESCRIPTION:Paper Location Assignment Notifications\nURL:https://neurips.cc\nEND:VEVENT",
           "sha256": "962ac1ceafc38a739b5f06fb026b9b76ae0ae057298d5af5d8c8c8981879efcc"
+        },
+        {
+          "observed_at": "2026-12-25T00:16:52+00:00",
+          "raw": "BEGIN:VEVENT\nSUMMARY:NeurIPS Paper Location Assignment Notifications\nDTSTART:20261006T170000Z\nDTEND:20261006T173000Z\nDTSTAMP:20261224T161653Z\nUID:PaperLocationAssignmentNotifications--neurips-2026--781\nCATEGORIES:\nDESCRIPTION:Paper Location Assignment Notifications\nURL:https://neurips.cc\nEND:VEVENT",
+          "sha256": "4f47d5e0ee35359fb368dc3b4743c6aefe7f186a324ef534e717d15edbbd6794"
         }
       ]
     },
     "neurips|VEVENT|UID:PaperLocationSelectionDeadline--neurips-2026--774": {
-      "current_sha256": "46956f37359363046705dc7f76304c4de81a870fcecd1e606ad2cd4f198dde91",
+      "current_sha256": "2b68d9993afaec626ba18255fa198702ca5860ce788beffde2f35d87e3af3903",
       "first_seen_at": "2026-12-17T08:39:00+00:00",
       "kind": "VEVENT",
       "original_uid": "PaperLocationSelectionDeadline--neurips-2026--774",
@@ -1934,7 +1999,7 @@
       "source_id": "neurips",
       "source_name": "NeurIPS",
       "tzid": null,
-      "updated_at": "2026-12-24T18:45:40+00:00",
+      "updated_at": "2026-12-25T00:16:52+00:00",
       "versions": [
         {
           "observed_at": "2026-12-17T08:39:00+00:00",
@@ -2070,6 +2135,11 @@
           "observed_at": "2026-12-24T18:45:40+00:00",
           "raw": "BEGIN:VEVENT\nSUMMARY:NeurIPS Paper Presentation Site Preference Form Deadline\nDTSTART:20261001T115959Z\nDTEND:20261001T122959Z\nDTSTAMP:20261224T104542Z\nUID:PaperLocationSelectionDeadline--neurips-2026--774\nCATEGORIES:\nDESCRIPTION:Paper Presentation Site Preference Form Deadline\nURL:https://blog.neurips.cc/2026/08/27/navigating-neurips-2026-a-breakdown\n -of-the-multi-site-registration-process/\nEND:VEVENT",
           "sha256": "46956f37359363046705dc7f76304c4de81a870fcecd1e606ad2cd4f198dde91"
+        },
+        {
+          "observed_at": "2026-12-25T00:16:52+00:00",
+          "raw": "BEGIN:VEVENT\nSUMMARY:NeurIPS Paper Presentation Site Preference Form Deadline\nDTSTART:20261001T115959Z\nDTEND:20261001T122959Z\nDTSTAMP:20261224T161653Z\nUID:PaperLocationSelectionDeadline--neurips-2026--774\nCATEGORIES:\nDESCRIPTION:Paper Presentation Site Preference Form Deadline\nURL:https://blog.neurips.cc/2026/08/27/navigating-neurips-2026-a-breakdown\n -of-the-multi-site-registration-process/\nEND:VEVENT",
+          "sha256": "2b68d9993afaec626ba18255fa198702ca5860ce788beffde2f35d87e3af3903"
         }
       ]
     }
